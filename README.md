@@ -141,9 +141,7 @@ The Streamlit dashboard includes:
 
 ## Notes
 
-- The current project is built around the two datasets already available locally.
-- The earlier NOAA 60-year / 12-station / SST wording is not yet represented by the current files in `data/`.
-- If you later add NOAA station data or sea-surface-temperature data, the pipeline can be extended to support that version of the project.
+- The current project is built around the two datasets already available locally i.e., CO2 emissions dataset by NOAA and Global weather repository by kaggle
 
 ## Future Improvements
 
@@ -152,7 +150,3 @@ The Streamlit dashboard includes:
 - Save model comparison plots automatically
 - Add feature importance reporting
 - Add downloadable predictions from the Streamlit interface
-
-## Authoring Note
-
-This README reflects the project as it is currently implemented and verified locally.
